@@ -228,18 +228,23 @@ const ANDROID_CAPABILITIES = [
 const ANDROID_SCREENSHOTS = [
   {
     src: `${BASE}images/screenshots/companion-and-ime.png`,
-    title: 'Companion App & Live Keyboard',
-    caption: 'Tune mechanical audio volume, haptic weight, and test the live IME directly inside the companion app.',
+    title: 'Companion Studio & Classic Mode',
+    caption: 'Guided 2-step setup, Classic / Crystal / Blueprint mode switcher, 0.25× Slow-Mo toggle, and live test box.',
   },
   {
     src: `${BASE}images/screenshots/ime-predictions.png`,
-    title: '3-Slot Predictive Ribbon',
-    caption: 'Real-time prefix matching and autocorrect suggestions anchored cleanly above the 17 milled slots.',
+    title: '4,770-Word Offline Predictions',
+    caption: 'On-device 3-slot prediction ribbon and autocorrect anchored cleanly above the 17 milled steel lever slots.',
   },
   {
     src: `${BASE}images/screenshots/ime-dark-host.png`,
-    title: 'System-Wide Dark Host Integration',
-    caption: 'Porcelain enamel caps, chrome bezels, and crimson Backspace adapt cleanly inside any Android text field.',
+    title: 'Crystal X-Ray (0.25× Slow-Mo)',
+    caption: 'Translucent acrylic-glass keycaps expose every steel lever linkage and twin 12-turn Spacebar coil springs.',
+  },
+  {
+    src: `${BASE}images/screenshots/ime-blueprint.png`,
+    title: 'Blueprint Engineering View',
+    caption: 'Pure chassis schematic isolating split gimbal C-arcs, hourglass Z-strut, and Spacebar torsion bail.',
   },
 ] as const;
 
@@ -834,7 +839,7 @@ export const EngineeringDossier = memo(function EngineeringDossier({
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 lg:col-span-7">
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
               {ANDROID_SCREENSHOTS.map((shot) => (
                 <figure
                   key={shot.title}
